@@ -11,4 +11,5 @@ Used resources:
 * An active Subnet ID
 
 
-
+![1](./09_IaC_with_AWS_CFT-1787150507542.webp)
+![2](./09_IaC_with_AWS_CFT-1787150516218.webp)
