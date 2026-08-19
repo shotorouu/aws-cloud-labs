@@ -2,7 +2,7 @@ This is my first CFT. It contains an EC2 instance and a SG for it that exposes p
 Also, it uses the "!GetAtt" feature
 
 Used resources:
-2. https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-ec2-instance.html
+1. https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-ec2-instance.html
 3. https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-ec2-securitygroup.html
 
 ## Prerequisites
